@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php:*)",
+      "Bash(echo:*)",
+      "Bash(composer update:*)",
+      "Bash(composer:*)",
+      "Bash(curl -s http://127.0.0.1:8001/)",
+      "Bash(curl -s http://127.0.0.1:8002/)",
+      "Bash(curl -s http://127.0.0.1:8002/login)",
+      "Bash(curl:*)",
+      "Bash(/dev/null)",
+      "Bash(find:*)",
+      "Bash(for controller in CategoryController ContactController NoticeBoardController SubCategoryController TagController)",
+      "Bash(do echo \"Fixing $controller...\")",
+      "Bash(done)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
